@@ -185,3 +185,10 @@ li ul {
 .modal-body .img-fluid.portait{
     max-height:800px;
 }
+.ceramics-gallery{
+    max-width: 740px;
+    grid-template-columns:repeat(2, minmax(0, 1fr));
+}
+.ceramics-gallery .photo-thumbnail{
+    width:100%:
+}
