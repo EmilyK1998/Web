@@ -195,6 +195,15 @@ li ul {
 footer{
     text-align: center;
 }
+body{
+    color:var(--darkbackground);
+}
+body.dark-mode{
+    --darkaccent: #77A418;
+    --darkborder: #B04EBF;
+    --darkbackground: #31133c;
+    --light: #e1cedc;
+}
 @media(max-width:750px){
     .hero{
         flex-direction:column;
