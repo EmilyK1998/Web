@@ -33,6 +33,9 @@ body{
     flex-direction: row;
 
 }
+.hero-text h1{
+    font-size:50px;
+}
 .hero-text,
 .hero-image {
     flex-basis: 50%;
@@ -95,6 +98,7 @@ nav a:hover {
     margin-bottom: 10px;
     color: var(--dark);
     text-align: center;
+    font-size:25px;
 }
 .content-wrap {
     display: flex;
@@ -163,11 +167,21 @@ li ul {
 }
 .photo-thumbnail{
     display:block;
-    width:100%;
+    width:auto;
     cursor:zoom-in;
     border:3px solid var(--lightborder);
     border-radius:12px;
     padding:6px;
     background: var(--lightborder);
     overflow:hidden;
+}
+.modal-body .img-fluid{
+    max-width:100%;
+    width:700px;
+    object-fit:contain;
+    display:block;
+    margin:0 auto;
+}
+.modal-body .img-fluid.portait{
+    max-height:800px;
 }
