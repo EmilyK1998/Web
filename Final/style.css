@@ -195,18 +195,35 @@ li ul {
 footer{
     text-align: center;
 }
+h3, p{
+    font-size:20px;
+}
+.spicy-rice-regular {
+    font-family: "Spicy Rice", serif;
+    font-weight: 400;
+    font-style: normal;
+}
 body{
     color:var(--dark);
 }
 body.dark-mode{
     --background: #19151c;
-        --darkbackground: #19151c;
-        --lightborder: #432d49;
-        --lightaccent: #39333d;
-        --lighthover: #6e4a77;
+        --darkbackground: #33283b;
+        --lightborder: #f351d8;
+        --lightaccent: #77A418;
+        --lighthover: #1c6c0e;
         --light: #f5eafa;
-        --dark: #f5eafa;
+        --dark: #33283b;
         --darkborder: #b985c5;
+        footer{
+            color:#f5eafa;;
+        }
+        figcaption{
+            color:#f5eafa;
+        }
+        h3, p{
+            color:#f5eafa;
+        }
 }
 @media(max-width:750px){
     .hero{
