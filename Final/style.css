@@ -219,6 +219,9 @@ h3, p{
     border: 20px solid var(--border);
     border-radius: 8px;
 }
+.avatar{
+    flex: 0 0 40%;
+}
 .card {
     background: var(--lightborder);
     border-radius: 8px;
@@ -238,7 +241,17 @@ h3, p{
     text-align: left;
     color: var(--border);
     gap: 20;
+    flex:1;
 }
+@media (max-width:650px){
+    .card{
+        flex-direction:column;
+    }
+    .avatar{
+        width:100%;
+    }
+}
+
 @-webkit-keyframes tracking-in-expand {
     0% {
         letter-spacing: -0.5em;
@@ -284,9 +297,6 @@ body.dark-mode{
             color:#f5eafa;;
         }
         figcaption{
-            color:#f5eafa;
-        }
-        h3, p{
             color:#f5eafa;
         }
 }
