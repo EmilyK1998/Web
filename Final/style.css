@@ -212,7 +212,33 @@ h3, p{
     -webkit-animation: tracking-in-expand 0.7s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
     animation: tracking-in-expand 0.7s cubic-bezier(0.215, 0.610, 0.355, 1.000) both;
 }
+.avatar img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 20px solid var(--border);
+    border-radius: 8px;
+}
+.card {
+    background: var(--lightborder);
+    border-radius: 8px;
+    display: flex;
+    flex-direction: row;
+    margin: 50px auto;
+    padding: 32px;
+    width: min(700px, 90%);
+    max-width: 90%;
+    border: 3px solid var(--lightborder);
+    gap: 24px;
+    justify-content: center;
+    align-items: center;
+}
 
+.text-card {
+    text-align: left;
+    color: var(--border);
+    gap: 20;
+}
 @-webkit-keyframes tracking-in-expand {
     0% {
         letter-spacing: -0.5em;
