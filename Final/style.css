@@ -192,7 +192,9 @@ li ul {
 .ceramics-gallery .photo-thumbnail{
     width:100%;
 }
-
+footer{
+    text-align: center;
+}
 @media(max-width:750px){
     .hero{
         flex-direction:column;
