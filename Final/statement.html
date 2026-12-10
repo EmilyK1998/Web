@@ -9,28 +9,27 @@
       href="https://fonts.googleapis.com/css2?family=Englebert&family=Spicy+Rice&display=swap"
       rel="stylesheet"
     />
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Spicy+Rice&display=swap"
-      rel="stylesheet"
-    />
     <link rel="stylesheet" href="style.css" />
-    <title>Artist Statement</title>
+    <title>About Me</title>
   </head>
   <body>
-    <nav>
-      <p class="englebert-regular">
-        <a href="photography.html">Photography</a>
-      </p>
-      <p class="englebert-regular"><a href="ceramics.html">Ceramics</a></p>
-      <p class="englebert-regular">
-        <a href="digitalmedia.html">Digital Art</a>
-      </p>
-      <p class="englebert-regular"><a href="statement.html">About Me</a></p>
-      <p class="englebert-regular"><a href="misc.html">Collage</a></p>
-      <p class="englebert-regular"><a href="index.html">Home</a></p>
+    <button type="button" id="themeToggle" aria-pressed="false">Dark mode</button>
+    <progress id="pageProgress" max="100" value="0" aria-label="Page reading progress"></progress>
+    <nav aria-label="Main navigation">
+      <ul class="englebert-regular">
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="ceramics.html">Ceramics</a></li>
+        <li><a href="digitalmedia.html">Digital Art</a></li>
+        <li><a href="statement.html" aria-current="page">About Me</a></li>
+        <li><a href="misc.html">Collage</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
     </nav>
+    <header class="hero">
+      <div class="hero-text">
+        <h1 class="spicy-rice-regular tracking-in-expand">About Me</h1>
+      </div>
+    </header>
     <div class="card">
       <div class="avatar">
         <img

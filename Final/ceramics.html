@@ -6,28 +6,29 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Englebert&family=Spicy+Rice&display=swap" rel="stylesheet">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Spicy+Rice&display=swap" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
-  
+
     <title>Ceramics</title>
   </head>
   <body>
-    <nav>
-      <p class="englebert-regular"><a href="photography.html">Photography</a></p>
-      <p class="englebert-regular"><a href="ceramics.html">Ceramics</a></p>
-      <p class="englebert-regular"><a href="digitalmedia.html">Digital Art</a></p>
-      <p class="englebert-regular"><a href="statement.html">About Me</a></p>
-      <p class="englebert-regular"><a href="misc.html">Collage</a></p>
-      <p class="englebert-regular"><a href="index.html">Home</a></p>
-</nav>
+    <button type="button" id="themeToggle" aria-pressed="false">Dark mode</button>
+    <progress id="pageProgress" max="100" value="0" aria-label="Page reading progress"></progress>
+    <nav aria-label="Main navigation">
+      <ul class="englebert-regular">
+        <li><a href="photography.html">Photography</a></li>
+        <li><a href="ceramics.html" aria-current="page">Ceramics</a></li>
+        <li><a href="digitalmedia.html">Digital Art</a></li>
+        <li><a href="statement.html">About Me</a></li>
+        <li><a href="misc.html">Collage</a></li>
+        <li><a href="index.html">Home</a></li>
+      </ul>
+    </nav>
     <header class="hero">
       <div class="hero-text">
         <h1 class="spicy-rice-regular tracking-in-expand">Ceramics</h1>
       </div>
-    
+
     </header>
     <main class="main">
         <h2 class="englebert-regular">
@@ -42,131 +43,66 @@
             <h3>Fun Fact</h3>
       <ol class="englebert-regular">
         <li>
-          My ceramic jug pictured here, named "I'm Just a Little Guy" was featured in the MCC 
+          My ceramic jug pictured here, named "I'm Just a Little Guy" was featured in the MCC
           showcase Fall 2026
         </li>
       </ol>
-      <video controls preload="metadata" playsinline>
-        <source src="" type="video/mp4">
-      </video>
-      
     </aside>
-    <div class="content-wrap">
-      <aside class="sidebar">
-
-      <section class="photo-grid" aria-label="photography collection">
+      <section class="photo-grid ceramics-gallery" aria-label="ceramics collection">
         <figure>
                 <button type="button" class="photo-thumbnail" data-bs-toggle="modal" data-bs-target="#photoModal">
           <img src="images/littleguy.jpeg" alt="Blue jug with polka-dots and a little face">
           </button>
-                <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="model-title fs-5" id="photoModalTitle"> Photo Preview</h2>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <img id="modalImage" class="img-fluid" src="images/littleguy.jpeg" alt="Blue jug with polka-dots and a little face">
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-      </figure>
           <figcaption>I'm Just a Little Guy</figcaption>
         </figure>
           <figure>
                <button type="button" class="photo-thumbnail" data-bs-toggle="modal" data-bs-target="#photoModal">
           <img src="images/eyes.jpeg" alt="a bottle with two cartoon-ish eyes">
           </button>
-                <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="model-title fs-5" id="photoModalTitle"> Photo Preview</h2>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <img id="modalImage" class="img-fluid" src="images/eyes.jpeg" alt="a bottle with two cartoon-ish eyes">
-            </div>
-          </div>
-        </div>
-      </div>
+
           <figcaption>Eyes</figcaption>
         </figure>
            <figure>
                <button type="button" class="photo-thumbnail" data-bs-toggle="modal" data-bs-target="#photoModal">
           <img src="images/horses.jpeg" alt="a blue cup with running horses">
           </button>
-                <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="model-title fs-5" id="photoModalTitle"> Photo Preview</h2>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <img id="modalImage" class="img-fluid" src="images/horses.jpeg" alt="A blue cup with horses">
-            </div>
-          </div>
-        </div>
-      </div>
+
           <figcaption>Wild Horses</figcaption>
                </figure>
            <figure>
                <button type="button" class="photo-thumbnail" data-bs-toggle="modal" data-bs-target="#photoModal">
           <img src="images/celestial.jpeg" alt="a blue ceramic cube with a celestial pattern">
           </button>
-                <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="model-title fs-5" id="photoModalTitle"> Photo Preview</h2>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <img id="modalImage" class="img-fluid" src="images/celestial.jpeg" alt="a blue ceramic cube with a celestial pattern">
-            </div>
-          </div>
-        </div>
-      </div>
+
           <figcaption>Celestial</figcaption>
                </figure>
            <figure>
                <button type="button" class="photo-thumbnail" data-bs-toggle="modal" data-bs-target="#photoModal">
           <img src="images/fish.jpeg" alt="a purple bowl that resembles a fish">
           </button>
-                <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
-        <div class="modal-dialog modal-dialog-centered modal-xl">
-          <div class="modal-content">
-            <div class="modal-header">
-              <h2 class="model-title fs-5" id="photoModalTitle"> Photo Preview</h2>
-              <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
-            </div>
-            <div class="modal-body">
-              <img id="modalImage" class="img-fluid" src="images/fish.jpeg" alt="a purple bowl that resembles a fish">
-            </div>
+
+          <figcaption>Purple Fish</figcaption>
+        </figure>
+      </section>
+    </div>
+    <div class="modal fade" id="photoModal" tabindex="-1" aria-labelledby="photoModalTitle" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-xl">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h2 class="modal-title fs-5" id="photoModalTitle">Photo preview</h2>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            <img id="modalImage" class="img-fluid" src="images/littleguy.jpeg" alt="Blue jug with polka-dots and a little face">
           </div>
         </div>
       </div>
-          <figcaption>Purple Fish</figcaption>
-      </section>
-
-      <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
-      <script>
-        const modalImage = document.getElementById("modalImage");
-        document.querySelectorAll(".photo-grid img").forEach((photo) => {
-          photo.addEventListener("click", () => {
-            modalImage.src = photo.src;
-            modalImage.alt = photo.alt;
-          });
-        });
-        </script>
+    </div>
     <footer>
     <p>©Emily Kraft</p>
     <p><a href="index.html">Home!</a></p>
     </footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     <script src="script.js"></script>
   </body>
 </html>

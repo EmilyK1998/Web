@@ -13,9 +13,43 @@
     --darkborder:#B04EBF ;
     --light:#e1cedc ;
     --dark:#280916 ;
+    --border:#280916;
 }
 body{
     background:var(--background);
+}
+#themeToggle {
+    position: fixed;
+    top: 12px;
+    right: 12px;
+    z-index: 1100;
+    padding: 8px 14px;
+    border: 2px solid var(--lightborder);
+    border-radius: 999px;
+    background: var(--darkbackground);
+    color: var(--light);
+    font-family: "Englebert", cursive;
+    cursor: pointer;
+}
+#pageProgress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1200;
+    width: 100%;
+    height: 6px;
+    border: 0;
+    appearance: none;
+    background: var(--lightaccent);
+}
+#pageProgress::-webkit-progress-bar {
+    background: var(--lightaccent);
+}
+#pageProgress::-webkit-progress-value {
+    background: var(--darkaccent);
+}
+#pageProgress::-moz-progress-bar {
+    background: var(--darkaccent);
 }
 .hero {
     display: flex;
@@ -66,9 +100,19 @@ nav {
     display: flex;
     justify-content: center;
     gap: 15px;
-    margin: 30px auto;
+    margin: 60px auto 30px;
     flex-wrap: wrap;
     text-decoration: none;
+}
+nav ul {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin: 0;
+    padding: 0 1rem;
+    width: 100%;
+    list-style: none;
+    flex-wrap: wrap;
 }
 nav a {
     display: inline-block;
@@ -288,10 +332,10 @@ body.dark-mode{
     --background: #19151c;
         --darkbackground: #33283b;
         --lightborder: #f351d8;
-        --lightaccent: #77A418;
+        --lightaccent: #536b1f;
         --lighthover: #1c6c0e;
         --light: #f5eafa;
-        --dark: #33283b;
+        --dark: #f5eafa;
         --darkborder: #b985c5;
         footer{
             color:#f5eafa;;
